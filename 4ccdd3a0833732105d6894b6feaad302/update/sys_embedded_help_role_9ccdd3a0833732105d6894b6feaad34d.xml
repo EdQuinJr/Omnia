@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1604622_enterp_0.admin" name="x_1604622_enterp_0.admin">d8cdd3a0833732105d6894b6feaad347</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:22:25</sys_created_on>
+        <sys_id>9ccdd3a0833732105d6894b6feaad34d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>d8cdd3a0833732105d6894b6feaad347</sys_name>
+        <sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope>
+        <sys_update_name>sys_embedded_help_role_9ccdd3a0833732105d6894b6feaad34d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:22:25</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

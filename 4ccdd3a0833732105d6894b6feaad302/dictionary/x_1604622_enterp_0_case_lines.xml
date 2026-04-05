@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="08382169833732105d6894b6feaad39b" label="Case Lines" max_length="40" name="x_1604622_enterp_0_case_lines" type="collection">
+        <element label="Parent Case" max_length="32" name="parent_case" reference="x_1604622_enterp_0_retail_core_case" type="reference"/>
+        <element label="Resolution Target" max_length="40" name="resolution_target" type="glide_date_time"/>
+        <element label="Assigned Sub-team" max_length="32" name="assigned_sub_team" reference="sys_user_group" type="reference"/>
+        <element choice="3" default="pending" label="Line Status" max_length="40" name="line_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="2" value="resolved"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Work in Progress" sequence="1" value="work_in_progress"/>
+            </choice>
+        </element>
+        <element choice="1" label="Line Item Type" max_length="40" name="line_item_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Product Defect" sequence="0" value="product_defect"/>
+                <element inactive_on_update="false" label="Logistics Delay" sequence="3" value="logistics_delay"/>
+                <element inactive_on_update="false" label="Service Request" sequence="1" value="service_request"/>
+                <element inactive_on_update="false" label="Invoice Dispute" sequence="2" value="invoice_dispute"/>
+            </choice>
+        </element>
+        <element label="Associated Order" max_length="80" name="associated_order" type="string"/>
+        <index name="index">
+            <element name="assigned_sub_team"/>
+        </index>
+        <index name="index2">
+            <element name="parent_case"/>
+        </index>
+    </element>
+</database>

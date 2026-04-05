@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8ace15a98373f6105d6894b6feaad385" label="Multistore Configuration" max_length="40" name="x_1604622_enterp_0_multistore_configuration" type="collection">
+        <element label="Template Case" max_length="32" name="template_case" reference="sys_template" type="reference"/>
+        <element label="Configuration Name" max_length="80" name="config_name" type="string"/>
+        <element label="Target Region" max_length="32" name="target_region" reference="cmn_location" type="reference"/>
+        <element choice="3" default="draft" label="Execution Status" max_length="40" name="execution_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="Ready for Execution" sequence="1" value="ready_for_execution"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Executing" sequence="2" value="executing"/>
+                <element inactive_on_update="false" label="Failed" sequence="4" value="failed"/>
+            </choice>
+        </element>
+        <element choice="3" default="to_fill_in_pa" label="Target Store Type" max_length="40" name="target_store_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="to fill in pa" sequence="0" value="to_fill_in_pa"/>
+            </choice>
+        </element>
+        <element label="Generated Count" max_length="40" name="generated_count" type="integer"/>
+        <element label="Assignment Group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <index name="index">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index2">
+            <element name="target_region"/>
+        </index>
+        <index name="index3">
+            <element name="template_case"/>
+        </index>
+    </element>
+</database>

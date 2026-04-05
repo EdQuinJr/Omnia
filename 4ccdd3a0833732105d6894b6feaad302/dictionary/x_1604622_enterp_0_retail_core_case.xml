@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bd907de983bb32105d6894b6feaad35c" extends="sn_customerservice_case" label="Retail Core Case" max_length="40" name="x_1604622_enterp_0_retail_core_case" type="collection">
+        <element choice="3" default="low_backoffice_only" label="Customer Impact" max_length="40" name="customer_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium (Degraded Service)" sequence="1" value="medium_degraded_service"/>
+                <element inactive_on_update="false" label="High (Store Closure)" sequence="0" value="high_store_closure"/>
+                <element inactive_on_update="false" label="Low (Backoffice only)" sequence="2" value="low_backoffice_only"/>
+            </choice>
+        </element>
+        <element label="Walk-in Customer" max_length="40" name="walk_in_customer" type="boolean"/>
+        <element label="Affected Store" max_length="32" name="affected_store" reference="x_1604622_enterp_0_store_location" type="reference"/>
+        <element label="Resolution Notes" max_length="40" name="resolution_notes" type="journal_input"/>
+        <element choice="3" label="Retail Category" max_length="40" name="retail_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Facilities" sequence="1" value="facilities"/>
+                <element inactive_on_update="false" label="Compliance" sequence="4" value="compliance"/>
+                <element inactive_on_update="false" label="Staffing" sequence="3" value="staffing"/>
+                <element inactive_on_update="false" label="Merchandising" sequence="0" value="merchandising"/>
+                <element inactive_on_update="false" label="IT POS" sequence="2" value="it_pos"/>
+            </choice>
+        </element>
+        <element label="Multi-Store Parent" max_length="32" name="multi_store_parent" reference="x_1604622_enterp_0_retail_core_case" type="reference"/>
+        <element label="Store Equipment" max_length="32" name="store_equipment" reference="sn_install_base_item" type="reference"/>
+    </element>
+</database>

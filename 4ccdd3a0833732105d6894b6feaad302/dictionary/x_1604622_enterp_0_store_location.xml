@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="174759e98333f6105d6894b6feaad3ca" extends="cmn_location" label="Store Location" max_length="40" name="x_1604622_enterp_0_store_location" type="collection">
+        <element label="Operating Account" max_length="32" name="operating_account" reference="customer_account" type="reference"/>
+        <element choice="3" label="Store Status" max_length="40" name="store_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Temporarily Closed" sequence="2" value="temporarily_closed"/>
+                <element inactive_on_update="false" label="Permanently Closed" sequence="3" value="permanently_closed"/>
+                <element inactive_on_update="false" label="Pre-opening" sequence="0" value="pre_opening"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+            </choice>
+        </element>
+        <element label="Regional Manager" max_length="32" name="regional_manager" reference="sys_user" type="reference"/>
+        <element choice="1" label="Ownership Type" max_length="40" name="ownership_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Franchise" sequence="1" value="franchise"/>
+                <element inactive_on_update="false" label="Corporate Owned" sequence="0" value="corporate_owned"/>
+                <element inactive_on_update="false" label="Joint Venture" sequence="2" value="joint_venture"/>
+            </choice>
+        </element>
+        <element label="Operating Hours" max_length="32" name="operating_hours" reference="cmn_schedule" type="reference"/>
+        <element label="Compliance Rating" max_length="40" name="compliance_rating" type="integer"/>
+        <element label="Store Manager" max_length="32" name="store_manager" reference="sys_user" type="reference"/>
+        <element label="Facility Vendor" max_length="32" name="facility_vendor" reference="core_company" type="reference"/>
+        <element choice="1" label="Store Subtype" max_length="40" name="store_subtype" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Standard Store" sequence="1" value="standard_store"/>
+                <element inactive_on_update="false" label="Kiosk" sequence="0" value="kiosk"/>
+                <element inactive_on_update="false" label="Flagship" sequence="2" value="flagship"/>
+                <element inactive_on_update="false" label="Warehouse" sequence="3" value="warehouse"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="facility_vendor"/>
+        </index>
+        <index name="index2">
+            <element name="operating_account"/>
+        </index>
+        <index name="index3">
+            <element name="operating_hours"/>
+        </index>
+        <index name="index4">
+            <element name="regional_manager"/>
+        </index>
+        <index name="index5">
+            <element name="store_manager"/>
+        </index>
+    </element>
+</database>

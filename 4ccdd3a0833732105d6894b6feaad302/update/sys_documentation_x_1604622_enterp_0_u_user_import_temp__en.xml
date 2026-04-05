@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="u_user_import_temp" language="en" table="x_1604622_enterp_0_u_user_import_temp">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>u_user_import_temp</label>
+            <language>en</language>
+            <name>x_1604622_enterp_0_u_user_import_temp</name>
+            <plural>u_user_import_temps</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-30 04:16:45</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>u_user_import_temp</sys_name>
+            <sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope>
+            <sys_update_name>sys_documentation_x_1604622_enterp_0_u_user_import_temp__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-30 04:16:45</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

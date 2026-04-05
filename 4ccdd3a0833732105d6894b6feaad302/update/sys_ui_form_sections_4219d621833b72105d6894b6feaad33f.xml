@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="4219d621833b72105d6894b6feaad33f" sys_domain="global" table="x_1604622_enterp_0_retail_core_case" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4e191a21833b72105d6894b6feaad326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1604622_enterp_0_retail_core_case" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4219d621833b72105d6894b6feaad33f</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4a19d621833b72105d6894b6feaad3f3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>da191a21833b72105d6894b6feaad37e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1604622_enterp_0_retail_core_case" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4219d621833b72105d6894b6feaad33f</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">12191a21833b72105d6894b6feaad35a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5a191a21833b72105d6894b6feaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1604622_enterp_0_retail_core_case" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4219d621833b72105d6894b6feaad33f</sys_ui_form>
+            <sys_ui_section caption="Closure Information" display_value="Closure Information" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">8a191a21833b72105d6894b6feaad340</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8a19d621833b72105d6894b6feaad3f2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1604622_enterp_0_retail_core_case" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4219d621833b72105d6894b6feaad33f</sys_ui_form>
+            <sys_ui_section caption="Major Case Information" display_value="Major Case Information" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">0a19d621833b72105d6894b6feaad3da</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c2191a21833b72105d6894b6feaad340</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1604622_enterp_0_retail_core_case" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">4219d621833b72105d6894b6feaad33f</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_1604622_enterp_0_retail_core_case" sys_domain="global" view="a1ace1f6f17322108bb2efdbde054ceb">06191a21833b72105d6894b6feaad327</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1604622_enterp_0_retail_core_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 05:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4219d621833b72105d6894b6feaad33f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1604622_enterp_0_retail_core_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope>
+            <sys_update_name>sys_ui_form_sections_4219d621833b72105d6894b6feaad33f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 05:56:22</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace" name="workspace">a1ace1f6f17322108bb2efdbde054ceb</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

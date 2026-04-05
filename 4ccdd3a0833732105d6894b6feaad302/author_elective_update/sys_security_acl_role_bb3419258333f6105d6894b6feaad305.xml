@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:55:34</sys_created_on>
+        <sys_id>bb3419258333f6105d6894b6feaad305</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1604622_enterp_0_store_location.x_1604622_enterp_0.admin</sys_name>
+        <sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope>
+        <sys_security_acl display_value="x_1604622_enterp_0_store_location">bb3419258333f6105d6894b6feaad300</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_bb3419258333f6105d6894b6feaad305</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:55:34</sys_updated_on>
+        <sys_user_role display_value="x_1604622_enterp_0.admin" name="x_1604622_enterp_0.admin">d8cdd3a0833732105d6894b6feaad347</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</application>
+        <file_path/>
+        <instance_id>70a900d01b96fdd439a54089bd4bcb0f</instance_id>
+        <instance_name>dev198543</instance_name>
+        <name>sys_security_acl_role_bb3419258333f6105d6894b6feaad305</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-23 00:55:34</sys_created_on><sys_id>bb3419258333f6105d6894b6feaad305</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1604622_enterp_0_store_location.x_1604622_enterp_0.admin</sys_name><sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package><sys_policy/><sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope><sys_security_acl display_value="x_1604622_enterp_0_store_location">bb3419258333f6105d6894b6feaad300</sys_security_acl><sys_update_name>sys_security_acl_role_bb3419258333f6105d6894b6feaad305</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-23 00:55:34</sys_updated_on><sys_user_role display_value="x_1604622_enterp_0.admin" name="x_1604622_enterp_0.admin">d8cdd3a0833732105d6894b6feaad347</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>1106261860</payload_hash>
+        <record_name>x_1604622_enterp_0_store_location.x_1604622_enterp_0.admin</record_name>
+        <reverted_from/>
+        <source>00cdd3a0833732105d6894b6feaad331</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:55:34</sys_created_on>
+        <sys_id>bb3419258333f6105d6894b6feaad30a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d1830a5230000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:55:34</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>7b3419252d33f61073b979877b7cef09</update_guid>
+        <update_guid_history>7b3419252d33f61073b979877b7cef09:1106261860</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1604622_enterp_0_store_location.x_1604622_enterp_0.admin">29451da58333f6105d6894b6feaad3bd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 01:00:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>1065d06a27934df09ba3db516278b840</sys_id>
+        <sys_metadata>bb3419258333f6105d6894b6feaad305</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1604622_enterp_0_store_location.x_1604622_enterp_0.admin</sys_name>
+        <sys_package display_value="Enterprise Retail Operations" source="x_1604622_enterp_0">4ccdd3a0833732105d6894b6feaad302</sys_package>
+        <sys_parent display_value="">bb3419258333f6105d6894b6feaad300</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Enterprise Retail Operations">4ccdd3a0833732105d6894b6feaad302</sys_scope>
+        <sys_scope_delete display_value="">81a94e511eaf49deb0013db160357e44</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_bb3419258333f6105d6894b6feaad305</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_bb3419258333f6105d6894b6feaad305">bb3419258333f6105d6894b6feaad30a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 01:00:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
